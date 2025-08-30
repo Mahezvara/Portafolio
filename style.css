@@ -1,0 +1,360 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #0d0d0d; 
+  color: #eaeaea;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: #111;
+  padding: 15px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #00bfff;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: #eaeaea;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #00bfff;
+}
+
+/* Inicio */
+.inicio {
+  text-align: center;
+  padding: 120px 20px;
+  background: linear-gradient(180deg, #0d0d0d, #111);
+  color: white;
+}
+
+.inicio h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.inicio .btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #00bfff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.inicio .btn:hover {
+  background: #0099cc;
+}
+
+/* Secciones */
+section {
+  padding: 80px 20px;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #00bfff;
+}
+
+/* Acerca */
+.acerca .contenido {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.acerca img {
+  width: 180px;
+  border-radius: 50%;
+  border: 3px solid #00bfff;
+}
+
+.acerca p {
+  color: #ccc;
+}
+
+/* Habilidades */
+.habilidades {
+  background: #111;
+}
+
+.skills {
+  max-width: 700px;
+  margin: auto;
+}
+
+.skill {
+  margin-bottom: 25px;
+}
+
+.skill span {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.barra {
+  background: #222;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progreso {
+  background: linear-gradient(90deg, #00bfff, #0066ff);
+  color: white;
+  padding: 6px;
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+/* Proyectos */
+.proyectos .grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  width: 280px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #00bfff;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #00bfff;
+}
+
+.card p {
+  color: #ccc;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #00bfff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card a:hover {
+  color: #0099cc;
+}
+
+/* Contacto */
+.contacto {
+  background: #111;
+}
+
+.contacto-grid {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: auto;
+}
+
+.contacto .info {
+  flex: 1;
+  min-width: 250px;
+  color: #ccc;
+}
+
+.contacto form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 280px;
+}
+
+.contacto input, .contacto textarea {
+  padding: 12px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: white;
+  border-radius: 8px;
+}
+
+.contacto button {
+  background: #00bfff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contacto button:hover {
+  background: #0099cc;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #0d0d0d;
+  color: #888;
+  border-top: 1px solid #222;
+}
+
+footer a {
+  color: #00bfff;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #0099cc;
+}
+
+/* Animaciones */
+#changing-text {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff;
+  border-right: 2px solid #00bfff;
+  padding-right: 5px;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* Botón hamburguesa (solo visible en móviles) */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* En móviles */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    color: #00bfff;
+  }
+
+  .menu {
+    display: none; /* Oculto por defecto */
+    flex-direction: column;
+    width: 100%;
+    background: #111;
+    padding: 10px 0;
+    border-top: 1px solid #222;
+  }
+
+  .menu li {
+    text-align: center;
+    margin: 10px 0;
+  }
+
+  .menu.show {
+    display: flex; /* Se muestra al hacer clic */
+  }
+}
+
+/* Estilo general de la navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Logo a la izq, hamburguesa a la der */
+  align-items: center;
+  padding: 15px 20px;
+}
+
+/* Menú normal (desktop) */
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+/* Botón hamburguesa */
+.hamburger {
+  display: none; /* oculto en escritorio */
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ----- Responsivo ----- */
+@media (max-width: 768px) {
+  .navbar ul {
+    max-height: 0;              /* escondido al inicio */
+    overflow: hidden;           /* oculta lo que sobrepasa */
+    flex-direction: column;
+    text-align: center;
+    background: #0d0d0d;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    transition: max-height 0.4s ease-out; /* animación suave */
+  }
+
+  .navbar ul.active {
+    max-height: 500px; /* suficiente para mostrar los enlaces */
+    padding: 10px 0;
+    transition: max-height 0.4s ease-in; /* animación al abrir */
+  }
+
+  .hamburger {
+    display: block; /* aparece el ícono en móviles */
+    font-size: 28px;
+    cursor: pointer;
+  }
+}
+
