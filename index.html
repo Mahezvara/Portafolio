@@ -9,47 +9,49 @@
 <body>
   <!-- Barra de navegación -->
   <header>
-  <nav class="navbar">
-    <div class="logo">Mi Portfolio</div>
-
-    <!-- Botón hamburguesa -->
-    <div class="hamburger" id="hamburger">
-      ☰
+    <nav class="navbar">
+      <div class="logo">Mi Portfolio</div>
+      <div class="hamburger" id="hamburger">☰</div>
+      <ul class="menu" id="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#acerca">Acerca de</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <!-- Menú lateral para móviles -->
+    <div class="side-menu" id="sideMenu">
+      <span class="close-btn" id="closeMenu">&times;</span>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#acerca">Acerca de</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
     </div>
-
-    <!-- Menú de navegación -->
-    <ul class="menu" id="menu">
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#acerca">Acerca de</a></li>
-      <li><a href="#habilidades">Habilidades</a></li>
-      <li><a href="#proyectos">Proyectos</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
-  </nav>
-</header>
-
+  </header>
 
   <!-- Inicio -->
   <section id="inicio" class="inicio">
-  <h1><span id="changing-text"></span></h1>
-  <p>Estudiante de bachillerato apasionado por la tecnologia</p>
-  <a href="#contacto" class="btn">¡Contáctame!</a>
- </section>
-
- <script src="script.js"></script>
-
+    <h1><span id="changing-text"></span></h1>
+    <p>Estudiante de bachillerato apasionado por la tecnologia</p>
+    <a href="#contacto" class="btn">¡Contáctame!</a>
+  </section>
 
   <!-- Acerca de mí -->
   <section id="acerca" class="acerca">
     <h2>Acerca de Mí</h2>
     <div class="contenido">
-      <img src="https://i.imgur.com/4ZQZ4qX.jpeg" alt="Perfil">
+      <img src="https://i.imgur.com/fweCUSa.jpeg" alt="Perfil">
       <p>
-        Soy un desarrollador web frontend con pasión por crear interfaces de usuario atractivas y funcionales.
-        Me especializo en HTML, CSS y JavaScript, y siempre estoy buscando aprender nuevas tecnologías
-        y mejorar mis habilidades.<br><br>
-        Mi objetivo es crear sitios web que no solo se vean bien, sino que también brinden una excelente
-        experiencia de usuario. Creo en el poder del código limpio, el diseño responsivo y la accesibilidad web.
+        Soy un desarrollador web frontend principiante con muchas ganas de aprender y crecer en este mundo.
+        Trabajo con HTML, CSS y JavaScript, y me gusta enfocarme en la parte visual,
+        creando páginas que se vean atractivas y modernas.<br><br>
+        Todavía no tengo proyectos grandes, pero este portafolio es mi forma de mostrar un poco sobre mí y lo que estoy aprendiendo.
+        Me encanta la tecnología, los videojuegos y todo lo que tenga que ver con el mundo digital,
+        por eso cada día trato de mejorar mis habilidades y dar lo mejor en lo que hago.
       </p>
     </div>
   </section>
@@ -124,8 +126,11 @@
   <footer>
     <p>© 2025 Mi Portfolio. Todos los derechos reservados.</p>
     <div class="redes">
-      <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">Twitter</a>
+      <a href="https://www.facebook.com/miguelangel.hernandez.3998263" target=" _blank">Facebook</a> |
+      <a href="https://github.com/Mahezvara" target="_blank">GitHub</a> |
+      <a href="https://www.instagram.com/miyelho?igsh=aHhidzg1bTd1aTVu" target="_blank">Instagram</a>
     </div>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -99,15 +99,18 @@ section h2 {
   max-width: 900px;
   margin: auto;
   display: flex;
+  flex-direction: column;
   align-items: center;
   gap: 30px;
   flex-wrap: wrap;
 }
 
 .acerca img {
-  width: 180px;
+  display: block;
+  margin: 0 auto;
   border-radius: 50%;
-  border: 3px solid #00bfff;
+  max-width: 180px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
 }
 
 .acerca p {
@@ -283,6 +286,59 @@ footer a:hover {
   user-select: none;
 }
 
+/* Menú lateral (side-menu) */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -320px; /* Oculto fuera de pantalla */
+  width: 320px;
+  height: 100vh;
+  background: #111;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.4);
+  transition: right 0.3s ease;
+  z-index: 999;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.side-menu.show {
+  right: 0; /* Aparece */
+}
+
+.side-menu .close-btn {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-size: 2rem;
+  color: #00bfff;
+  cursor: pointer;
+  user-select: none;
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 40px;
+}
+
+.side-menu li {
+  margin: 25px 0;
+  text-align: center;
+}
+
+.side-menu a {
+  color: #eaeaea;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.side-menu a:hover {
+  color: #00bfff;
+}
+
 /* En móviles */
 @media (max-width: 768px) {
   .hamburger {
@@ -307,54 +363,11 @@ footer a:hover {
   .menu.show {
     display: flex; /* Se muestra al hacer clic */
   }
+
+  .menu { display: none !important; }
+  .side-menu { display: flex; }
 }
-
-/* Estilo general de la navbar */
-.navbar {
-  display: flex;
-  justify-content: space-between; /* Logo a la izq, hamburguesa a la der */
-  align-items: center;
-  padding: 15px 20px;
-}
-
-/* Menú normal (desktop) */
-.navbar ul {
-  display: flex;
-  list-style: none;
-  gap: 20px;
-}
-
-/* Botón hamburguesa */
-.hamburger {
-  display: none; /* oculto en escritorio */
-  font-size: 28px;
-  cursor: pointer;
-}
-
-/* ----- Responsivo ----- */
-@media (max-width: 768px) {
-  .navbar ul {
-    max-height: 0;              /* escondido al inicio */
-    overflow: hidden;           /* oculta lo que sobrepasa */
-    flex-direction: column;
-    text-align: center;
-    background: #0d0d0d;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    transition: max-height 0.4s ease-out; /* animación suave */
-  }
-
-  .navbar ul.active {
-    max-height: 500px; /* suficiente para mostrar los enlaces */
-    padding: 10px 0;
-    transition: max-height 0.4s ease-in; /* animación al abrir */
-  }
-
-  .hamburger {
-    display: block; /* aparece el ícono en móviles */
-    font-size: 28px;
-    cursor: pointer;
-  }
+@media (min-width: 769px) {
+  .side-menu { display: none !important; }
 }
 
